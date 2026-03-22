@@ -78,11 +78,11 @@ Short description of the project.
 
 # 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Darkenola-black?style=for-the-badge\&logo=github)](https://github.com/Darkenola)
+[![GitHub](https://img.shields.io/badge/GitHub-Darkenola-black?style=for-the-badge\&logo=github)](https://github.com/umutartik)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-darkenola-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/darkenola/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-darkenola-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/umutartik/)
 
-[![Instagram](https://img.shields.io/badge/Instagram-han_atc-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/han_atc/)
+[![Instagram](https://img.shields.io/badge/Instagram-han_atc-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/umutt2l/)
 
 ---
 
