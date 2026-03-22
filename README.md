@@ -50,7 +50,7 @@ I'm **Umut**, a developer passionate about building software, exploring technolo
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
 ![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-[![Website](https://img.shields.io/badge/Website-Umutatici.xyz-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://Umutatici.xyz)
+[![Website](https://img.shields.io/badge/Website-Umutatici.xyz-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://umutartik.ebyubilgisayar.com.tr/)
 
 ---
 
@@ -78,11 +78,11 @@ Short description of the project.
 
 # 🌐 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Darkenola-black?style=for-the-badge\&logo=github)](https://github.com/umutartik)
+[![GitHub](https://img.shields.io/badge/GitHub-UmutArtik-black?style=for-the-badge\&logo=github)](https://github.com/umutartik)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-darkenola-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/umutartik/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-umutartik-blue?style=for-the-badge\&logo=linkedin)](https://www.linkedin.com/in/umutartik/)
 
-[![Instagram](https://img.shields.io/badge/Instagram-han_atc-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/umutt2l/)
+[![Instagram](https://img.shields.io/badge/Instagram-umutt2l-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)](https://www.instagram.com/umutt2l/)
 
 ---
 
